@@ -1,0 +1,1 @@
+# characterrmanager_fx_DenGegana
