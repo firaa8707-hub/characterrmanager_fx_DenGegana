@@ -1,0 +1,57 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.unpri.charactermanager.controller.CharacterController"
+      spacing="15"
+      alignment="TOP_CENTER"
+      prefWidth="700"
+      prefHeight="600">
+
+    <padding>
+        <Insets top="25" right="25" bottom="25" left="25"/>
+    </padding>
+
+    <Label text="CHARACTER MANAGER"/>
+
+    <Label text="Add New Character"/>
+
+    <TextField fx:id="nameField"
+               promptText="Enter character name"/>
+
+    <ComboBox fx:id="typeCombo"
+              promptText="Select character type"/>
+
+    <Spinner fx:id="levelSpinner"/>
+
+    <HBox spacing="10">
+        <Button text="Save Character"
+                onAction="#handleSave"/>
+
+        <Button text="Reset"
+                onAction="#handleReset"/>
+    </HBox>
+
+    <Label fx:id="messageLabel"/>
+
+    <Separator/>
+
+    <Label text="Character List"/>
+
+    <VBox fx:id="cardsBox" spacing="10"/>
+
+    <Label fx:id="countLabel"
+           text="Total Characters: 0"/>
+
+    <Label fx:id="avgLevelLabel"
+           text="Average Level: 0.0"/>
+
+    <Label fx:id="statusLabel"
+           text="Ready"/>
+
+</VBox>
